@@ -1,0 +1,4 @@
+Income,job,20000
+Income,intern,10000
+Expense,travel,1000
+Expense,food,2000
